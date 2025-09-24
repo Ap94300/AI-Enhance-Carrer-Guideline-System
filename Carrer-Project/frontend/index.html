@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Career Recommendation Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1 class="dashboard-title"><span style="vertical-align:middle;">🧑‍💼</span> AI Career Recommendation System</h1>
+            <p class="dashboard-subtitle">Personalized Career Guidance Powered by AI</p>
+        </header>
+        <main>
+            <section class="input-section animate-fade-in">
+                <h2><span style="vertical-align:middle;">📝</span> Enter Candidate Details</h2>
+                <form id="careerForm">
+                    <label>Age:
+                        <input type="number" name="age" min="10" max="100" required placeholder="Enter age">
+                    </label>
+                    <label>Education:
+                        <select name="education" required>
+                            <option value="">Select Education</option>
+                            <option value="High School">High School</option>
+                            <option value="Bachelor's">Bachelor's</option>
+                            <option value="Master's">Master's</option>
+                            <option value="PhD">PhD</option>
+                        </select>
+                    </label>
+                    <label>Skills:</label>
+                    <div class="skills-checkbox-grid">
+                        <label><input type="checkbox" name="skills" value=".NET"> .NET</label>
+                        <label><input type="checkbox" name="skills" value="AI"> AI</label>
+                        <label><input type="checkbox" name="skills" value="Adobe Creative Suite"> Adobe Creative Suite</label>
+                        <label><input type="checkbox" name="skills" value="Adobe Illustrator"> Adobe Illustrator</label>
+                        <label><input type="checkbox" name="skills" value="Adobe Photoshop"> Adobe Photoshop</label>
+                        <label><input type="checkbox" name="skills" value="Adobe XD"> Adobe XD</label>
+                        <label><input type="checkbox" name="skills" value="Agile"> Agile</label>
+                        <label><input type="checkbox" name="skills" value="Algorithms"> Algorithms</label>
+                        <label><input type="checkbox" name="skills" value="Analytics"> Analytics</label>
+                        <label><input type="checkbox" name="skills" value="Android"> Android</label>
+                        <label><input type="checkbox" name="skills" value="Automation"> Automation</label>
+                        <label><input type="checkbox" name="skills" value="Big Data"> Big Data</label>
+                        <label><input type="checkbox" name="skills" value="Business Analysis"> Business Analysis</label>
+                        <label><input type="checkbox" name="skills" value="C#"> C#</label>
+                        <label><input type="checkbox" name="skills" value="C++"> C++</label>
+                        <label><input type="checkbox" name="skills" value="CRM"> CRM</label>
+                        <label><input type="checkbox" name="skills" value="CSS"> CSS</label>
+                        <label><input type="checkbox" name="skills" value="Cloud Computing"> Cloud Computing</label>
+                        <label><input type="checkbox" name="skills" value="Communication"> Communication</label>
+                        <label><input type="checkbox" name="skills" value="Content Creation"> Content Creation</label>
+                        <label><input type="checkbox" name="skills" value="Content Strategy"> Content Strategy</label>
+                        <label><input type="checkbox" name="skills" value="Content Writing"> Content Writing</label>
+                        <label><input type="checkbox" name="skills" value="Copywriting"> Copywriting</label>
+                        <label><input type="checkbox" name="skills" value="Creativity"> Creativity</label>
+                        <label><input type="checkbox" name="skills" value="Cybersecurity"> Cybersecurity</label>
+                        <label><input type="checkbox" name="skills" value="Data Analysis"> Data Analysis</label>
+                        <label><input type="checkbox" name="skills" value="Data Mining"> Data Mining</label>
+                        <label><input type="checkbox" name="skills" value="Data Science"> Data Science</label>
+                        <label><input type="checkbox" name="skills" value="Data Structures"> Data Structures</label>
+                        <label><input type="checkbox" name="skills" value="Data Visualization"> Data Visualization</label>
+                        <label><input type="checkbox" name="skills" value="Data Warehousing"> Data Warehousing</label>
+                        <label><input type="checkbox" name="skills" value="Deep Learning"> Deep Learning</label>
+                        <label><input type="checkbox" name="skills" value="DevOps"> DevOps</label>
+                        <label><input type="checkbox" name="skills" value="Digital Illustration"> Digital Illustration</label>
+                        <label><input type="checkbox" name="skills" value="Digital Marketing"> Digital Marketing</label>
+                        <label><input type="checkbox" name="skills" value="ETL"> ETL</label>
+                        <label><input type="checkbox" name="skills" value="Econometrics"> Econometrics</label>
+                        <label><input type="checkbox" name="skills" value="Embedded Systems"> Embedded Systems</label>
+                        <label><input type="checkbox" name="skills" value="Excel"> Excel</label>
+                        <label><input type="checkbox" name="skills" value="Financial Analysis"> Financial Analysis</label>
+                        <label><input type="checkbox" name="skills" value="Graphic Design"> Graphic Design</label>
+                        <label><input type="checkbox" name="skills" value="HTML"> HTML</label>
+                        <label><input type="checkbox" name="skills" value="Illustration"> Illustration</label>
+                        <label><input type="checkbox" name="skills" value="Interaction Design"> Interaction Design</label>
+                        <label><input type="checkbox" name="skills" value="IoT"> IoT</label>
+                        <label><input type="checkbox" name="skills" value="Java"> Java</label>
+                        <label><input type="checkbox" name="skills" value="JavaScript"> JavaScript</label>
+                        <label><input type="checkbox" name="skills" value="Linux"> Linux</label>
+                        <label><input type="checkbox" name="skills" value="Machine Learning"> Machine Learning</label>
+                        <label><input type="checkbox" name="skills" value="Marketing Strategy"> Marketing Strategy</label>
+                        <label><input type="checkbox" name="skills" value="Microservices"> Microservices</label>
+                        <label><input type="checkbox" name="skills" value="NLP"> NLP</label>
+                        <label><input type="checkbox" name="skills" value="Natural Language Processing"> Natural Language Processing</label>
+                        <label><input type="checkbox" name="skills" value="Negotiation"> Negotiation</label>
+                        <label><input type="checkbox" name="skills" value="Network Security"> Network Security</label>
+                        <label><input type="checkbox" name="skills" value="Node.js"> Node.js</label>
+                        <label><input type="checkbox" name="skills" value="Project Management"> Project Management</label>
+                        <label><input type="checkbox" name="skills" value="Prototyping"> Prototyping</label>
+                        <label><input type="checkbox" name="skills" value="Python"> Python</label>
+                        <label><input type="checkbox" name="skills" value="R"> R</label>
+                        <label><input type="checkbox" name="skills" value="React"> React</label>
+                        <label><input type="checkbox" name="skills" value="Research"> Research</label>
+                        <label><input type="checkbox" name="skills" value="Risk Analysis"> Risk Analysis</label>
+                        <label><input type="checkbox" name="skills" value="SEO"> SEO</label>
+                        <label><input type="checkbox" name="skills" value="SQL"> SQL</label>
+                        <label><input type="checkbox" name="skills" value="Social Media"> Social Media</label>
+                        <label><input type="checkbox" name="skills" value="Software Design"> Software Design</label>
+                        <label><input type="checkbox" name="skills" value="Spring"> Spring</label>
+                        <label><input type="checkbox" name="skills" value="Statistical Analysis"> Statistical Analysis</label>
+                        <label><input type="checkbox" name="skills" value="Statistics"> Statistics</label>
+                        <label><input type="checkbox" name="skills" value="Storytelling"> Storytelling</label>
+                        <label><input type="checkbox" name="skills" value="System Design"> System Design</label>
+                        <label><input type="checkbox" name="skills" value="TensorFlow"> TensorFlow</label>
+                        <label><input type="checkbox" name="skills" value="UI Design"> UI Design</label>
+                        <label><input type="checkbox" name="skills" value="UI/UX"> UI/UX</label>
+                        <label><input type="checkbox" name="skills" value="UX"> UX</label>
+                        <label><input type="checkbox" name="skills" value="UX Design"> UX Design</label>
+                        <label><input type="checkbox" name="skills" value="UX Research"> UX Research</label>
+                        <label><input type="checkbox" name="skills" value="UX/UI"> UX/UI</label>
+                        <label><input type="checkbox" name="skills" value="User Research"> User Research</label>
+                    </div>
+                    <label>Interest:
+                        <select name="interests" id="interests" required style="border: 2px solid #6a11cb; background: #f7faff;">
+                            <option value="">Select</option>
+                            <option value="AI">AI</option>
+                            <option value="Academia">Academia</option>
+                            <option value="Analytics">Analytics</option>
+                            <option value="Arts">Arts</option>
+                            <option value="Automation">Automation</option>
+                            <option value="Biotech">Biotech</option>
+                            <option value="Business">Business</option>
+                            <option value="Coding">Coding</option>
+                            <option value="Communications">Communications</option>
+                            <option value="Content">Content</option>
+                            <option value="Cybersecurity">Cybersecurity</option>
+                            <option value="Data Analysis">Data Analysis</option>
+                            <option value="Data Analytics">Data Analytics</option>
+                            <option value="Data Science">Data Science</option>
+                            <option value="Design">Design</option>
+                            <option value="Digital Media">Digital Media</option>
+                            <option value="Electronics">Electronics</option>
+                            <option value="Engineering">Engineering</option>
+                            <option value="Finance">Finance</option>
+                            <option value="Gaming">Gaming</option>
+                            <option value="Healthcare">Healthcare</option>
+                            <option value="Innovation">Innovation</option>
+                            <option value="Language">Language</option>
+                            <option value="Linguistics">Linguistics</option>
+                            <option value="Management">Management</option>
+                            <option value="Marketing">Marketing</option>
+                            <option value="Media">Media</option>
+                            <option value="Mobile Apps">Mobile Apps</option>
+                            <option value="Research">Research</option>
+                            <option value="Security">Security</option>
+                            <option value="Social Media">Social Media</option>
+                            <option value="Software Development">Software Development</option>
+                            <option value="Software Engineering">Software Engineering</option>
+                            <option value="Statistics">Statistics</option>
+                            <option value="Technology">Technology</option>
+                            <option value="User Experience">User Experience</option>
+                            <option value="Web Design">Web Design</option>
+                            <option value="Web Development">Web Development</option>
+                        </select>
+                    </label>
+                    <button type="submit" class="animated-btn" style="margin-top:18px; font-size:1.15rem; display:flex; align-items:center; gap:8px;">
+                        <span>🔎</span> Get Recommendation
+                    </button>
+                </form>
+            </section>
+            <div class="divider"><span>🔽</span></div>
+            <section class="result-section animate-slide-up" id="resultSection" style="display:none;">
+                <h2><span style="vertical-align:middle;">🎯</span> Recommended Career</h2>
+                <div class="career-result" id="careerResult"></div>
+            </section>
+        </main>
+        <footer>
+            <div class="divider"></div>
+            <p style="margin-top:10px;">© 2025 AI Career Recommendation System</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
